@@ -1,36 +1,18 @@
-# Sentinel FIM
+# 🛡️ Sentinel FIM
 
-Sentinel FIM is a lightweight File Integrity Monitoring tool written in Python.
+A lightweight **File Integrity Monitoring (FIM)** tool written in Python.
 
-It creates a baseline of file hashes and later scans the same folder to detect added, modified, or deleted files.
+Sentinel FIM creates a secure baseline of file hashes using **SHA-256** and continuously scans directories to detect:
 
-## Features
+- ✅ Added files
+- ✅ Modified files
+- ✅ Deleted files
 
-- SHA-256 file hashing
-- Baseline creation
-- Detect added files
-- Detect modified files
-- Detect deleted files
-- JSON baseline storage
-- Command-line interface
-- Automated tests with pytest
+This project demonstrates practical cybersecurity concepts including integrity monitoring, hashing, automation, and secure file verification.
 
-## Project Structure
+---
 
-```text
-sentinel_fim/
-├── cli.py
-├── diff.py
-├── models.py
-├── scanner.py
-└── storage.py
-
-
-Sentinel FIM is a lightweight File Integrity Monitoring tool written in Python.
-
-It creates a baseline of file hashes and later scans the same folder to detect added, modified, or deleted files.
-
-## Features
+# 🚀 Features
 
 - SHA-256 file hashing
 - Baseline creation
@@ -39,59 +21,93 @@ It creates a baseline of file hashes and later scans the same folder to detect a
 - Detect deleted files
 - JSON baseline storage
 - Command-line interface
-- Automated tests with pytest
+- Automated scanning
+- Cross-platform Python implementation
 
-## Project Structure
+---
+
+# 📂 Project Structure
 
 ```text
-sentinel_fim/
-├── cli.py
-├── diff.py
-├── models.py
-├── scanner.py
-└── storage.py
+Sentinel-FIM/
+│
+├── sentinel_fim/
+│   ├── cli.py
+│   ├── scanner.py
+│   ├── storage.py
+│   ├── diff.py
+│   └── models.py
+│
+├── tests/
+├── README.md
+├── requirements.txt
+├── LICENSE
+└── baseline.json
 ```
 
-## Usage
+# ⚙️ Installation
+
+```bash
+git clone https://github.com/casper-bolt/Sentinel-FIM.git
+
+cd Sentinel-FIM
+
+pip install -r requirements.txt
+```
+
+---
+
+# ▶️ Usage
 
 Create a baseline:
 
 ```bash
-python3 -m sentinel_fim.cli baseline .
+python -m sentinel_fim create ./folder
 ```
 
 Scan for changes:
 
 ```bash
-python3 -m sentinel_fim.cli scan .
+python -m sentinel_fim scan ./folder
 ```
 
-Run tests:
+---
 
-```bash
-python3 -m pytest
-```
+# 🔐 Technologies
 
-## Example Output
+- Python
+- SHA-256
+- JSON
+- File System Monitoring
 
-```text
-Baseline created: baseline.json
-Files recorded: 492
-```
+---
 
-```text
-[MODIFIED] README.md
-[ADDED] new_file.txt
-[DELETED] old_file.txt
-```
+# 📚 What I Learned
 
-## What I Learned
+This project helped me understand:
 
-This project helped me learn:
-
+- Cryptographic hashing
+- File Integrity Monitoring
+- JSON storage
 - Python package structure
-- SHA-256 hashing
-- JSON serialization
-- File Integrity Monitoring (FIM)
-- Command-line applications
-- Unit testing with pytest
+- CLI application development
+- Git
+- GitHub
+- Secure file verification
+
+---
+
+# 🔮 Future Improvements
+
+- Real-time monitoring
+- Email alerts
+- Logging
+- Configuration files
+- GUI version
+- Scheduled scans
+
+---
+
+# 📄 License
+
+This project is released under the MIT License.
